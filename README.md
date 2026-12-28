@@ -1,16 +1,25 @@
-<h1 align="center">Gesture Object Vision</h1>
+<div align="center">
 
-<p align="center">
-  <b>A real-time AI computer vision system for hand gesture classification and object detection — powered by MediaPipe, TensorFlow, and YOLO11 via FastAPI WebSockets to a React dashboard.</b>
-</p>
+# Gesture Object Vision
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-</p>
+**A real-time AI computer vision system for hand gesture classification and object detection, powered by MediaPipe, TensorFlow, and YOLO11 via FastAPI WebSockets to a React dashboard.**
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
+[![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)](https://opencv.org/)
+
+<sub>
+<a href="#overview">Overview</a> &nbsp;·&nbsp;
+<a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
+<a href="#features">Features</a> &nbsp;·&nbsp;
+<a href="#tech-stack">Tech Stack</a> &nbsp;·&nbsp;
+<a href="#system-architecture">Architecture</a> &nbsp;·&nbsp;
+<a href="#running-locally">Run Locally</a>
+</sub>
+
+</div>
 
 ---
 
@@ -49,7 +58,7 @@
 ## Tech Stack
 
 | Layer | Technology |
-| --- | --- |
+| :--- | :--- |
 | **Frontend** | React, Vite, HTML5 Canvas, Vanilla CSS |
 | **Backend** | Python, FastAPI, Uvicorn, WebSockets |
 | **Machine Learning** | TensorFlow, Keras, MediaPipe, Ultralytics YOLO11 |
@@ -60,7 +69,7 @@
 ## System Architecture
 
 | Component | Technology | Role |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | **Feature Extractor** | MediaPipe Hands | Extracts 21 3D hand joint coordinates `(x, y, z)` per frame |
 | **Gesture Classifier** | Custom Keras MLP | Processes 42 normalized spatial features to predict gesture probabilities |
 | **Object Detector** | YOLO11 | Detects bounding boxes and returns normalized `[0..1]` relative coordinates |
@@ -94,6 +103,11 @@ App available at `http://localhost:5173`
 
 ---
 
-## Author
-
-**Jana Rashed** — [GitHub](https://github.com/janamirashed) · [LinkedIn](https://linkedin.com) · [Portfolio](https://janamirashed.github.io)
+<div align="center">
+<sub>
+<strong>Jana Rashed</strong> &nbsp;·&nbsp;
+<a href="https://github.com/janamirashed">GitHub</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/jana-rashed/">LinkedIn</a> &nbsp;·&nbsp;
+<a href="https://janamirashed.github.io/my-portfolio/">Portfolio</a>
+</sub>
+</div>
