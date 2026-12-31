@@ -29,15 +29,17 @@ A real-time computer vision system for hand gesture classification and object de
 
 Gesture Object Vision combines real-time hand gesture recognition and object tracking in a single dashboard. Live webcam frames stream continuously over a bi-directional WebSocket connection between a FastAPI backend and a React frontend. The backend extracts 21 3D hand landmarks using MediaPipe, normalizes spatial vectors, and predicts hand gestures (`thumbs_up`, `peace`, `heart`, `wave`, `fist`) using a custom Keras neural network. Simultaneously, a concurrent YOLO11 model identifies surrounding objects and returns normalized bounding boxes rendered live on HTML5 canvas overlays.
 
-## Screenshots
+## Demo
 
-### Web App Interface
+
+https://github.com/user-attachments/assets/61275753-61e1-44cf-8579-d344b144c1b6
+
 
 <p align="center">
-  <img src="frontend/public/interface.png" alt="Gesture Object Vision Interface" width="100%" />
+  <sub>Interface preview: <a href="frontend/public/interface.png">frontend/public/interface.png</a> &nbsp;·&nbsp; Training plot: <a href="model/plots/training_history.png">model/plots/training_history.png</a></sub>
 </p>
 
-### Model Training & Validation Performance
+## Model Training & Validation Performance
 
 <p align="center">
   <img src="model/plots/training_history.png" alt="Model Training Loss and Accuracy History" width="100%" />
