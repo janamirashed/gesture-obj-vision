@@ -2,6 +2,7 @@
 
 # Gesture Object Vision
 
+[![CI](https://img.shields.io/github/actions/workflow/status/janamirashed/gesture-obj-vision/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/janamirashed/gesture-obj-vision/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-Python-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
@@ -14,6 +15,7 @@
 <a href="#features">Features</a> &nbsp;·&nbsp;
 <a href="#tech-stack">Tech Stack</a> &nbsp;·&nbsp;
 <a href="#architecture">Architecture</a> &nbsp;·&nbsp;
+<a href="#structure">Structure</a> &nbsp;·&nbsp;
 <a href="#run-locally">Run Locally</a>
 </sub>
 
@@ -67,6 +69,36 @@ Gesture Object Vision combines real-time hand gesture recognition and object tra
 | Object Detector | YOLO11 | Detects bounding boxes and returns normalized `[0..1]` relative coordinates |
 | Streaming Engine | FastAPI WebSockets | Manages continuous bi-directional Base64 frame transport |
 | Dashboard UI | React + Canvas API | Renders mirrored video feed, object overlays, and gesture stickers |
+
+## Structure
+
+<details>
+<summary><b>View directory tree</b></summary>
+
+```text
+gesture-obj-vision/
+├── .github/workflows/ci.yml
+├── backend/
+│   ├── main.py                  # FastAPI entrypoint
+│   ├── routes/                  # WebSocket stream & REST inference routes
+│   └── utils/                   # Video processing helpers
+├── collection/                  # Data collection & preprocessing scripts
+├── data/processed/              # Processed landmarks & labels CSVs
+├── detection/                   # Gesture & YOLO11 object detectors
+├── frontend/
+│   ├── package.json
+│   ├── public/interface.png     # Web dashboard screenshot
+│   └── src/                     # React app, WebSocket hook, canvas drawing
+├── model/
+│   ├── architecture.py          # Keras MLP definition
+│   ├── train.py / evaluate.py   # Training & evaluation scripts
+│   ├── plots/training_history.png
+│   └── saved_models/            # Trained gesture_classifier.keras
+├── requirements.txt
+└── start.sh
+```
+
+</details>
 
 ## Run Locally
 
